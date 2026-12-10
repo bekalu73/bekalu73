@@ -2,7 +2,7 @@
 
 # Bekalu Sisay Iticha
 
-**Full-Stack & Mobile Developer • Ethiopia • Exploring ML & AI Engineering**
+**Full-Stack & Mobile Developer • Building Saba Tasks**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bekalusisay/)
 [![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bekalu73)
@@ -14,44 +14,11 @@
 
 ## About Me
 
-<table>
-<tr>
-<td width="55%" valign="top">
+I'm **Bekalu Sisay Iticha**, a Full-Stack and Mobile Developer building my startup, **Saba Tasks**, and crafting fast, reliable software products. My curiosity for how systems work end-to-end led me from responsive web interfaces with **React**, **Next.js**, and **TypeScript** to cross-platform mobile apps in **Flutter** and **React Native**, backed by **Node.js**, **Express**, and **Prisma ORM**.
 
-Hello there! I'm **Bekalu Sisay Iticha**, a Full-Stack and Mobile Developer based in **Ethiopia**. I build modern web applications, cross-platform mobile apps, and scalable backend systems, focusing on clean architecture, performance, and great user experiences.
-
-- **Web:** Building scalable apps with React, Next.js, TypeScript, and Tailwind CSS
-- **Mobile:** Developing cross-platform apps with Flutter, React Native, and Expo
-- **Backend & Data:** Designing APIs with Node.js, Express, Prisma ORM, and PostgreSQL/MongoDB
-- **AI & ML:** Exploring Machine Learning and AI engineering
-- **Learning:** Following the 4-month [DataTalksClub ML Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp)
-
-</td>
-<td width="45%" valign="top">
-
-```ts
-const bekalu = {
-  location: "Ethiopia",
-  role: "Full-Stack & Mobile Developer",
-  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-  mobile: ["Flutter", "Dart", "React Native", "Expo"],
-  backend: ["Node.js", "Express", "Prisma ORM"],
-  databases: ["PostgreSQL", "MongoDB", "MySQL", "Firebase"],
-  devops: ["Docker", "GitHub Actions", "Vercel"],
-  exploring: ["Python", "ML & AI Engineering"],
-  motto: "Build. Learn. Improve. Repeat.",
-};
-```
-
-</td>
-</tr>
-</table>
-
-<div align="center">
+I focus on clean architecture, maintainable code, and thoughtful user experiences across web, mobile, and data-driven applications.
 
 > _"Build. Learn. Improve. Repeat."_
-
-</div>
 
 ---
 
@@ -68,42 +35,11 @@ const bekalu = {
 
 ---
 
-## Focus & Current Learning
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🌐 Full-Stack Web
-- **React** & **Next.js** applications
-- **TypeScript** & **Tailwind CSS**
-- **Node.js**, **Express** & **Prisma ORM**
-
-</td>
-<td width="33%" valign="top">
-
-### 📱 Mobile Engineering
-- Cross-platform **Flutter**, **React Native** & **Expo**
-- Clean architecture & state management
-- Smooth, responsive mobile UX
-
-</td>
-<td width="34%" valign="top">
-
-### 🤖 ML & AI Engineering
-- [DataTalksClub ML Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp)
-- Python, data analysis & linear algebra
-- ML fundamentals & practical projects
-
-</td>
-</tr>
-</table>
-
----
-
-## GitHub Overview
+## GitHub Streak & Overview
 
 <div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=bekalu73&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 
 | Repositories | Activity & Code | Community |
 | :---: | :---: | :---: |
