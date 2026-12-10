@@ -1,77 +1,117 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=180&section=header&text=Bekalu%20Sisay%20Iticha&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%26%20Mobile%20Developer%20%7C%20Exploring%20ML%20%26%20AI%20Engineering&descSize=18&descAlignY=58" alt="Bekalu Sisay Iticha" />
+
+# Bekalu Sisay Iticha
+
+**Full-Stack & Mobile Developer • Ethiopia • Exploring ML & AI Engineering**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bekalusisay/)
+[![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bekalu73)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bekalusisay2010@gmail.com)
+
 </div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=bekalu73&style=for-the-badge&color=0284C7" alt="Profile Views" />
-</div>
+---
 
 ## About Me
 
-Hello there!
+<table>
+<tr>
+<td width="55%" valign="top">
 
-I'm **Bekalu Sisay Iticha**, a Full-Stack and Mobile Developer based in **Ethiopia**. I build modern web applications, cross-platform mobile apps, and scalable backend systems, focusing on clean architecture, performance, and great user experiences.
+Hello there! I'm **Bekalu Sisay Iticha**, a Full-Stack and Mobile Developer based in **Ethiopia**. I build modern web applications, cross-platform mobile apps, and scalable backend systems, focusing on clean architecture, performance, and great user experiences.
 
-- Building web applications with **React**, **Next.js**, and **TypeScript**.
-- Developing cross-platform mobile applications with **React Native**.
-- Building backend services and APIs with **Node.js** and **Express**.
-- Exploring **Machine Learning** and **AI engineering**.
-- Currently following the four-month [DataTalksClub ML Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp).
+- **Web:** Building scalable apps with React, Next.js, TypeScript, and Tailwind CSS
+- **Mobile:** Developing cross-platform apps with Flutter, React Native, and Expo
+- **Backend & Data:** Designing APIs with Node.js, Express, Prisma ORM, and PostgreSQL/MongoDB
+- **AI & ML:** Exploring Machine Learning and AI engineering
+- **Learning:** Following the 4-month [DataTalksClub ML Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp)
 
-> *"Build. Learn. Improve. Repeat."*
+</td>
+<td width="45%" valign="top">
+
+```ts
+const bekalu = {
+  location: "Ethiopia",
+  role: "Full-Stack & Mobile Developer",
+  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+  mobile: ["Flutter", "Dart", "React Native", "Expo"],
+  backend: ["Node.js", "Express", "Prisma ORM"],
+  databases: ["PostgreSQL", "MongoDB", "MySQL", "Firebase"],
+  devops: ["Docker", "GitHub Actions", "Vercel"],
+  exploring: ["Python", "ML & AI Engineering"],
+  motto: "Build. Learn. Improve. Repeat.",
+};
+```
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+> _"Build. Learn. Improve. Repeat."_
+
+</div>
+
+---
 
 ## Technologies & Tools
 
-**Frontend & Web**
+| Category | Stack |
+| :--- | :--- |
+| **Frontend & Web** | ![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF) ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4) ![Redux](https://img.shields.io/badge/Redux-0F172A?style=for-the-badge&logo=redux&logoColor=764ABC) ![Material UI](https://img.shields.io/badge/Material_UI-0F172A?style=for-the-badge&logo=mui&logoColor=007FFF) |
+| **Mobile Development** | ![Flutter](https://img.shields.io/badge/Flutter-0F172A?style=for-the-badge&logo=flutter&logoColor=54C5F8) ![Dart](https://img.shields.io/badge/Dart-0F172A?style=for-the-badge&logo=dart&logoColor=40C4FF) ![React Native](https://img.shields.io/badge/React_Native-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-0F172A?style=for-the-badge&logo=expo&logoColor=FFFFFF) |
+| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=FFFFFF) ![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28) ![Postman](https://img.shields.io/badge/Postman-0F172A?style=for-the-badge&logo=postman&logoColor=FF6C37) |
+| **ORMs & Databases** | ![Prisma](https://img.shields.io/badge/Prisma_ORM-0F172A?style=for-the-badge&logo=prisma&logoColor=FFFFFF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1) |
+| **DevOps, Cloud & Tools** | ![Docker](https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F172A?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=FFFFFF) ![Figma](https://img.shields.io/badge/Figma-0F172A?style=for-the-badge&logo=figma&logoColor=F24E1E) |
+| **ML & AI Engineering** | ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB) ![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=4DABCF) ![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=FFFFFF) ![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E) ![Jupyter](https://img.shields.io/badge/Jupyter-0F172A?style=for-the-badge&logo=jupyter&logoColor=F37626) |
 
-![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=1572B6)
+---
 
-**Mobile Development**
+## Focus & Current Learning
 
-![React Native](https://img.shields.io/badge/React_Native-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<table>
+<tr>
+<td width="33%" valign="top">
 
-**Backend Development**
+### 🌐 Full-Stack Web
+- **React** & **Next.js** applications
+- **TypeScript** & **Tailwind CSS**
+- **Node.js**, **Express** & **Prisma ORM**
 
-![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=FFFFFF)
+</td>
+<td width="33%" valign="top">
 
-**Databases**
+### 📱 Mobile Engineering
+- Cross-platform **Flutter**, **React Native** & **Expo**
+- Clean architecture & state management
+- Smooth, responsive mobile UX
 
-![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=4479A1)
+</td>
+<td width="34%" valign="top">
 
-**Tools & Platforms**
+### 🤖 ML & AI Engineering
+- [DataTalksClub ML Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp)
+- Python, data analysis & linear algebra
+- ML fundamentals & practical projects
 
-![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+</td>
+</tr>
+</table>
 
-**Currently Exploring**
+---
 
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB)
-![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=FFFFFF)
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-
-## Currently Learning
-
-**Machine Learning & AI Engineering**
-
-Following the four-month [DataTalksClub Machine Learning Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp).
-
-Exploring Python, data analysis, linear algebra, machine learning fundamentals, and practical ML projects.
-
-## GitHub Statistics
+## GitHub Overview
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=bekalu73&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=bekalu73&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
+
+| Repositories | Activity & Code | Community |
+| :---: | :---: | :---: |
+| [![Repositories](https://img.shields.io/badge/Explore-Repositories-0284C7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bekalu73?tab=repositories) | [![Overview](https://img.shields.io/badge/View-Contributions-0F172A?style=for-the-badge&logo=git&logoColor=38BDF8)](https://github.com/bekalu73) | [![Followers](https://img.shields.io/github/followers/bekalu73?style=for-the-badge&logo=github&color=0F172A&labelColor=0284C7)](https://github.com/bekalu73?tab=followers) |
+
 </div>
+
+---
 
 ## Let's Connect
 
@@ -81,6 +121,6 @@ Exploring Python, data analysis, linear algebra, machine learning fundamentals, 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bekalusisay2010@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bekalu73)
 
-*"Building solutions through code and continuous learning."*
+_"Building solutions through code and continuous learning."*
 
 </div>
